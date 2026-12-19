@@ -13,6 +13,7 @@ header{background:#fff;padding:14px 30px;display:flex;align-items:center;justify
 .logo{display:flex;flex-direction:column;line-height:1}
 .logo .mm{font-size:28px;font-weight:800;color:var(--orange);letter-spacing:1px}.logo .mm span{color:var(--green)}
 .logo .dc{background:var(--red);color:#fff;font-size:12px;font-weight:700;letter-spacing:4px;text-align:center;padding:3px 0;margin-top:3px}
+.logo-img{height:58px;width:auto;display:block}
 .hinfo{display:flex;gap:36px;flex-wrap:wrap}.hinfo div b{display:block;color:#999;font-size:11px;letter-spacing:1px}.hinfo div p{color:var(--orange);font-weight:700;font-size:15px}
 .hbtns{display:flex;gap:10px}
 .hbtns button{border:1px solid var(--green);background:#fff;color:#333;padding:9px 15px;border-radius:6px;font-weight:600;cursor:pointer;font-size:13px;display:flex;align-items:center;gap:6px}
@@ -98,7 +99,7 @@ table.pay{width:100%;border-collapse:collapse;margin-top:8px;font-size:13px}tabl
   <div class="topbar"><span>WELCOME TO MASTERMINDS COLLEGE</span>
     <span class="soc"><span>Twitter</span><span>Facebook</span><span>G+</span><span>YouTube</span><span>Instagram</span></span></div>
   <header>
-    <div class="logo"><div class="mm">SREE SAI MASTER <span>MINDS</span></div><div class="dc">DEGREE COLLEGE</div></div>
+    <div class="logo"><img src="logo.jpg" alt="Master Minds Degree College" class="logo-img"></div>
     <div class="hinfo"><div><b>EMAIL</b><p>principal.ssmmdc@gmail.com</p></div><div><b>CALL NOW</b><p>+91 7075468111/222/333</p></div></div>
     <div class="hbtns"><button onclick="openLogin()">Student Login <span class="dot">&#9654;</span></button>
       <button onclick="alert('College / Admin login is restricted.')">College Login <span class="dot">&#9654;</span></button></div>
@@ -199,9 +200,9 @@ table.pay{width:100%;border-collapse:collapse;margin-top:8px;font-size:13px}tabl
         <div class="center-logo"><div class="mm">SREE SAI MASTER <span>MINDS</span></div><div class="dc">DEGREE COLLEGE</div></div>
         <h2 class="title">LOGIN NOW</h2><div class="step-tag">Step 3 of 3 &mdash; Enter Credentials</div>
         <div class="err" id="err">Invalid credentials. Please check and try again.</div>
-        <label class="fld"><span>Admission Number</span><input id="adm" placeholder="e.g. 701015" autocomplete="off"></label>
-        <label class="fld"><span>SRO / SRN Number</span><input id="sro" placeholder="e.g. SRO0428618" autocomplete="off"></label>
-        <label class="fld"><span>Password</span><input id="pwd" type="password" placeholder="e.g. dinesh@2006" autocomplete="off"></label>
+        <label class="fld"><span>Admission Number</span><input id="adm" placeholder="Enter admission number" autocomplete="off"></label>
+        <label class="fld"><span>SRO / SRN Number</span><input id="sro" placeholder="Enter SRO / SRN number" autocomplete="off"></label>
+        <label class="fld"><span>Password</span><input id="pwd" type="password" placeholder="yourname@2006" autocomplete="off"></label>
         <button class="btn2" onclick="doLogin()">LOGIN NOW &#9654;</button><button class="btn2 ghost" onclick="scr('course')">&#8592; Back</button>
       </div>
     </div>
